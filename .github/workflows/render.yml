@@ -16,7 +16,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
       - run: npm install
       - name: Render vertical 720p MP4
         run: npx remotion render src/index.ts PomodoroVideo out/Neverest-Reels-720p.mp4 --codec=h264 --crf=18 --concurrency=2
